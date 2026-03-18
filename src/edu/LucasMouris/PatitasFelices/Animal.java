@@ -9,11 +9,12 @@ public  class Animal {
         System.out.println("El animal emite un sonido genérico");
     }
 
-    public static Integer calcularEdadHumana(int edadAnimal){
+    public static int calcularEdadHumana(int edadAnimal){
         return edadAnimal*7;
     }
 
-    public Animal(String nombre, int edad) {
+    public Animal(String chip,String nombre, int edad) {
+        this.chip = chip;
         this.nombre = nombre;
         this.edad = edad;
     }
@@ -41,10 +42,9 @@ public  class Animal {
     @Override
     public String toString() {
         return "Animal{" +
+                "Chip='" + chip + '\'' +
                 "nombre='" + nombre + '\'' +
                 ", edad=" + edad +
                 '}';
     }
-
-
 }

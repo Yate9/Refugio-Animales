@@ -8,8 +8,8 @@ public class Gato extends Animal{
         System.out.println("Miau Miau");
     }
 
-    public Gato(String nombre, int edad, Boolean esCazador) {
-        super(nombre, edad);
+    public Gato(String chip,String nombre, int edad, Boolean esCazador) {
+        super(chip, nombre, edad);
         this.esCazador = esCazador;
     }
 }
